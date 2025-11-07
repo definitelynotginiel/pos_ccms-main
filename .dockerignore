@@ -1,0 +1,13 @@
+node_modules
+vendor
+.git
+.env
+.dockerignore
+Dockerfile
+docker-compose.yml
+README.md
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+public/storage
